@@ -2,7 +2,7 @@
 
 주방과 욕실 제품 **231종**을 검색하고, 원하는 제품을 SketchUp 모델에 끌어 놓아 배치하는 무료 확장 프로그램입니다. 설치 후에는 인터넷 연결 없이 사용할 수 있습니다.
 
-**[최신 설치 파일 받기 (.rbz)](https://github.com/hkh80m-Aux/AIO-Library/releases/latest/download/AIO-Library-1.0.0.rbz)** · [릴리스 및 체크섬](https://github.com/hkh80m-Aux/AIO-Library/releases/latest)
+**[v1.0.0 설치 파일 받기 (.rbz)](https://github.com/hkh80m-Aux/AIO-Library/releases/download/v1.0.0/AIO-Library-1.0.0.rbz)** · [최신 릴리스 및 체크섬](https://github.com/hkh80m-Aux/AIO-Library/releases/latest)
 
 Windows용 SketchUp 2024에서 테스트했습니다. 웹 버전과 iPad용 SketchUp은 지원하지 않습니다.
 
@@ -15,6 +15,8 @@ Windows용 SketchUp 2024에서 테스트했습니다. 웹 버전과 iPad용 Sket
 이 설치 파일은 서명되지 않았습니다. 확장 프로그램 로드 정책에 따라 실행이 제한될 수 있습니다.
 
 ## 배치
+
+<img src="preview.png" width="335" alt="AIO Library 주방 탭과 제품별 배치 설정">
 
 | 작업 | 사용법 |
 | --- | --- |
